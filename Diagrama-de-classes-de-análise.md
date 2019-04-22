@@ -1,0 +1,1 @@
+O modelo de diagrama de classes ainda não está no seu estágio final, nenhuma classe possui métodos implementados, além da interface criada que é implementa em somente uma classe. Aguardo o feedback da equipe para possíveis alterações.
